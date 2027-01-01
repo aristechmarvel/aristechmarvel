@@ -139,4 +139,8 @@ My design principles include:
 
 I'm open to AI automation engineering opportunities, consulting engagements, strategic partnerships and collaborations involving intelligent business systems, AI solutions and workflow engineering.
 
+- **Email:** [kingsley@king.com](mailto:arisahkingsley@gmail.com)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/kingsley-arisah-2939b16b/)
+- **GitHub:** [Explore my projects](https://github.com/aristechmarvel)
+
 **Let's connect and build solutions that create measurable business value.**
